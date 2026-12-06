@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://os.smech.xyz/sitemap.xml
+Sitemap: https://os.smechlabs.org/sitemap.xml
