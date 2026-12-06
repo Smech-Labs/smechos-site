@@ -42,8 +42,47 @@
 
     <article class="download-card">
       <div class="download-card-header">
-        <h3>SmechOS 1.0 RC4 -- Founder Name Day Edition</h3>
+        <h3>SmechOS 1.0 RC4.5 -- Founder Patch Edition</h3>
         <span class="badge badge-beta">Release Candidate -- Latest</span>
+      </div>
+      <p>RC4.5 is RC4 with a newer kernel (Linux 6.12.120), RC4.5 branding in
+         the installer and system, and new installer slideshow artwork. The
+         desktop packages are the same as RC4. It was boot-tested in a
+         virtual machine, not on real hardware. <strong>Sound does not work
+         yet</strong> -- the fix ships as an update. Read the
+         <a href="https://github.com/Smech-Labs/smechlabs-iso-files/releases/tag/smechos-1.0-rc4.5-fpe">release notes</a>
+         before installing, or
+         <a href="https://pkg.smech.xyz/">browse the packages</a>.</p>
+      <dl class="download-meta">
+        <dt>Released</dt>
+        <dd>2026-12-06</dd>
+        <dt>Platform</dt>
+        <dd>x86_64, UEFI only</dd>
+        <dt>Desktop</dt>
+        <dd>KDE Plasma 6.8.3 (KDE Frameworks 6.32.0, Qt 6.11.2)</dd>
+        <dt>Package manager</dt>
+        <dd>spk 2.5.0</dd>
+        <dt>Init system</dt>
+        <dd>systemd 262.2</dd>
+        <dt>Installer</dt>
+        <dd>Calamares 3.3.14</dd>
+        <dt>Kernel</dt>
+        <dd>Linux 6.12.120</dd>
+        <dt>Size</dt>
+        <dd>2.36 GiB</dd>
+        <dt>SHA-256</dt>
+        <dd><code>27b6e8d9372ddbda381db46a2dc0530e573b645a8846d8e317f37cf2377fdb34</code></dd>
+      </dl>
+      <div class="download-actions">
+        <a class="btn btn-primary" href="https://downloads.smechlabs.org/smechos/smechos-1.0-rc4.5-20261206/SmechOS-1.0-RC4.5-20261206.iso">Download .iso</a>
+        <a class="btn btn-outline" href="https://github.com/Smech-Labs/smechlabs-iso-files/releases/tag/smechos-1.0-rc4.5-fpe">Release Notes</a>
+      </div>
+    </article>
+
+    <article class="download-card">
+      <div class="download-card-header">
+        <h3>SmechOS 1.0 RC4 -- Founder Name Day Edition</h3>
+        <span class="badge badge-beta">Previous Release Candidate</span>
       </div>
       <p>RC4 ships KDE Plasma 6.8.3, spk 2.5.0, and the Calamares installer.
          Read the known issues before installing or
@@ -164,7 +203,8 @@
     <h2>Verifying Your Download</h2>
     <p>After downloading, compare the file's checksum against the value
        listed above before writing it to a disk or booting it:</p>
-    <pre class="verify-cmd">sha256sum smechos-rc4-fnde.iso</pre>
+    <pre class="verify-cmd">sha256sum SmechOS-1.0-RC4.5-20261206.iso    # RC4.5
+sha256sum smechos-rc4-fnde.iso              # RC4</pre>
     <p>If the output doesn't match exactly, don't use the file -- re-download
        it instead.</p>
   </section>
